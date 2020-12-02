@@ -1,0 +1,1 @@
+Composite패턴을 적용하여 SceneGraph를 제작하였다.
